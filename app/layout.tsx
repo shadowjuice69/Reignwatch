@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Exilium",
+  title: "Reignwatch",
   description: "Exiled Reign kingdom intelligence and management.",
 };
 
