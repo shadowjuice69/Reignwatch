@@ -1,4 +1,4 @@
-# Exilium Architecture
+# Reignwatch Architecture
 
 ## Principles
 
@@ -6,7 +6,7 @@
 2. **Immutable history:** imports create snapshots. New imports do not silently replace old ones.
 3. **Provenance:** retain import time, source type, source filename or identifier, parser version, and validation results.
 4. **Unknown is not zero:** absent, blank, malformed, and explicit zero values remain distinguishable.
-5. **Project independence:** Exilium owns its infrastructure, credentials, data, and deployment configuration; it does not share Spartan resources.
+5. **Project independence:** Reignwatch owns its infrastructure, credentials, data, and deployment configuration; it does not share Spartan resources.
 6. **Replaceable ingestion:** CSV and a future authorized ERIS API adapter feed the same domain model.
 7. **Testable calculations:** game formulas live in domain/services modules, independent of any future interface or bot.
 
@@ -14,14 +14,14 @@
 
 - **Hosting/deployment:** Vercel.
 - **Database:** Neon PostgreSQL.
-- Exilium uses its own Vercel project and Neon project/database, with separate credentials and environment configuration.
+- Reignwatch uses its own Vercel project and Neon project/database, with separate credentials and environment configuration.
 - The initial application scaffold uses Next.js (TypeScript, App Router) and Neon's serverless driver.
 - No importer is implemented by this scaffold.
 - No Discord bot has been built or implemented. A Discord bot is future work only; its scope and technical design remain undecided.
 
 ## Database schema and migration ownership
 
-- The foundation schema is recorded in `db/migrations/0001_foundation.sql`. It was applied to the Exilium Neon project `exilium` on 2026-12-06. **Do not execute it again.**
+- The foundation schema is recorded in `db/migrations/0001_foundation.sql`. It was applied to the Reignwatch Neon project `exilium` on 2026-12-06. **Do not execute it again.**
 - The history-integrity changes are recorded in `db/migrations/0002_history_integrity.sql`. Migration 0002 was applied and tested in the same Neon project on 2026-12-06. **Do not execute it again.**
 - Migration 0002 closes the two review gaps identified in migration 0001: it enforces same-kingdom relationships between snapshots, imports, provinces, and raw import rows; and it blocks accidental deletion or truncation of historical snapshot, raw-row, and spell data, including deletes caused by cascading foreign keys.
 - A deliberate history purge requires explicitly setting `exilium.allow_history_delete` to `on` within the same transaction. This is an exceptional administrative operation, not routine application behavior.
@@ -34,7 +34,7 @@
 - Blitz is a future target and is not currently implemented.
 - There is no importer yet.
 - There is no Discord bot yet.
-- The current work is the website/application foundation and its connection to Exilium's own Neon database.
+- The current work is the website/application foundation and its connection to Reignwatch's own Neon database.
 
 ## Planned high-level data flow
 

@@ -1,8 +1,8 @@
-# Exilium
+# Reignwatch
 
 **Exiled Reign kingdom management, intelligence, and Discord bot system.**
 
-Exilium is a community-oriented toolkit for organizing kingdom information from authorized Exiled Reign data sources. The project is designed to support **Classic** first and **Blitz** as a separate, future server target, preserve imported snapshots, and provide useful kingdom analysis without taking in-game actions.
+Reignwatch is a community-oriented toolkit for organizing kingdom information from authorized Exiled Reign data sources. The project is designed to support **Classic** first and **Blitz** as a separate, future server target, preserve imported snapshots, and provide useful kingdom analysis without taking in-game actions.
 
 > **Project status:** Foundation stage. The initial importer targets Classic CSV exports. Blitz ingestion is planned but is not implemented or currently supported. ERIS API integration is planned only when official access and documentation are available.
 
@@ -20,7 +20,7 @@ Exilium is a community-oriented toolkit for organizing kingdom information from 
 
 - **Vercel** is the chosen hosting and deployment platform.
 - **Neon** is the chosen PostgreSQL database provider.
-- Exilium will use its own Vercel project, Neon project/database, credentials, and configuration. It will not share Spartan infrastructure, databases, code, or secrets.
+- Reignwatch will use its own Vercel project, Neon project/database, credentials, and configuration. It will not share Spartan infrastructure, databases, code, or secrets.
 
 Framework, schema, authentication, and the detailed deployment design remain implementation decisions and must be documented before they are introduced.
 
